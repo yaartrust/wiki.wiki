@@ -10,3 +10,5 @@ On **BASIC** page you can read about the fundamentals of YAAR Financial Technolo
 The main coding updates of YAAR TRUST Technology will be available at the corporate account at the link below:
 
 [YAAR TRUST DEVELOPMENT](https://github.com/yaar-trust)
+
+The main community chat will run on Glitter @  [ gitter.im/yaartrust ](https://gitter.im/yaartrust )
