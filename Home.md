@@ -5,4 +5,4 @@ The wiki guide you to discover the Open Bancking Ecosystem we are developing to 
 
 You may check the "Projects" TAB above to discover Projects updates and improvements.
 
-The **BASIC **will explain the fundamentals of the YAAR technologies integrated in the main infrastructure. 
+On **BASIC** page you can read about the fundamentals of YAAR Financial Technology and integration.
