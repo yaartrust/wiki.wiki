@@ -8,4 +8,5 @@ You may check the "Projects" TAB above to discover Projects updates and improvem
 On **BASIC** page you can read about the fundamentals of YAAR Financial Technology and integration.
 
 The main coding updates of YAAR will be available at the corporate account at the link below:
+
 [YAAR TRUST DEVELOPMENT](https://github.com/yaar-trust)
