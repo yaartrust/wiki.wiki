@@ -11,4 +11,5 @@ The main coding updates of YAAR TRUST Technology will be available at the corpor
 
 [YAAR TRUST DEVELOPMENT](https://github.com/yaar-trust)
 
-The main community chat will run on Glitter @  [ gitter.im/yaartrust ](https://gitter.im/yaartrust )
+The main community chat will run on Glitter @ 
+[![Gitter](https://badges.gitter.im/yaartrust/community.svg)](https://gitter.im/yaartrust/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
