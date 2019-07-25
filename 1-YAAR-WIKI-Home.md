@@ -1,12 +1,12 @@
-## Welcome to the wiki for YAAR!
+## Welcome
 
 Here you will get uptades over YAAR Technologies development and YAAR Blockchain network status.
-The wiki guide you to discover the Open Bancking Ecosystem we are developing to distribute Open Financial Instruments across multiple regions and any device.
+The wiki guide you to discover the Open Bancking Ecosystem we are developing to distribute YAAR Open Financial Instruments across multiple regions and devices.
 
-You may check the "Projects" TAB above to discover Projects updates and improvements.
+Please check the "Projects" TAB above to discover Projects updates and improvements.
 
 On **BASIC** page you can read about the fundamentals of YAAR Financial Technology and integration.
 
-The main coding updates of YAAR will be available at the corporate account at the link below:
+The main coding updates of YAAR TRUST Technology will be available at the corporate account at the link below:
 
 [YAAR TRUST DEVELOPMENT](https://github.com/yaar-trust)
