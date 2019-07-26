@@ -17,5 +17,12 @@ We are developing the smarter and fastest way to expanding and connecting market
 YAAR infrastructure main goal is to provide a stable solution to run infinite number of transactions in scalable networks to merge and adapt following country needs to allow local currency exchange to easily convert to digital currency and comply with regulations and speedup international trading of services and products.
 
 
+An interconnected stable and secure Open Banking Ecosystem to allow the entire world populations to purchase and store transaction history on Blockchain.
 
-_## An interconnected stable and secure Open Banking Ecosystem to allow the entire world populations to purchase and store transaction history on Blockchain._
+Making you comfortable to use our financial tools daily is the most important future we want to archive since the beginning. Forget about high interest fees on transaction and start feeling happy on adopting YAAR’s Financial instruments is mandatory to help minorities while keeping the Finance of community strong.
+
+## No matter where you are located you can always afford our solution and trust the blockchain certified secure network to fulfil your transactions needs.
+
+
+## # White Paper  > We believe in Open Banking solutions 
+# We move forward
