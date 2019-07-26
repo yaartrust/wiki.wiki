@@ -15,3 +15,9 @@ The main community chat will run on Glitter @
 [![Gitter](https://badges.gitter.im/yaartrust/community.svg)](https://gitter.im/yaartrust/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 Read our White Paper @ https://github.com/yaartrust/wiki/wiki/YAAR-WhitePaper
+
+We inform our followers that our official pages are listed here below:
+
+* https://yaar.io Main Coding source website
+* https://yaartrust.com Organization running the development
+* https://yaarbank.com Future WebPage of YAAR's Banking Solutions
