@@ -21,7 +21,7 @@ An interconnected stable and secure Open Banking Ecosystem to allow the entire w
 
 Making you comfortable to use our financial tools daily is the most important future we want to archive since the beginning. Forget about high interest fees on transaction and start feeling happy on adopting YAAR’s Financial instruments is mandatory to help minorities while keeping the Finance of community strong.
 
-## No matter where you can always afford our solution and trust the blockchain certified secured network to fulfil your transactions needs.
+## No matter where you can always afford our solutions and trust certified blockchain network to fulfil yours financial transaction needs.
 
 
 ## # White Paper  > We believe in Open Banking solutions 
