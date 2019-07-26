@@ -1,4 +1,4 @@
 * WIKI
 * BASIC
-* WHITEPAPER
+* [YAAR WhitePaper](https://github.com/yaartrust/wiki/wiki/YAAR-WhitePaper)
 
