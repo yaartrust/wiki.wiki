@@ -18,6 +18,6 @@ Read our White Paper @ https://github.com/yaartrust/wiki/wiki/YAAR-WhitePaper
 
 We inform our followers that our officials pages are listed below:
 
-* https://yaar.io Main Coding source website
+* https://yaar.io Main sourcecode website
 * https://yaartrust.com Organization running the development
 * https://yaarbank.com Future WebPage of YAAR's Banking Solutions
