@@ -1,6 +1,6 @@
 # YAAR’s goal is to merge global banking ecosystem data to benefit society financial growth on open secured networks
 
-We will assure here how the main YAAR infrastructure will run based on open secure low-impact blockchain at reduced cost to grant global transaction instantly while integrating customized user ID data settings.
+We will assure here how the main YAAR infrastructure will run based on open secure low-impact blockchain at reduced cost to grant global transaction instantly while integrating customized user ID data sharing settings.
 
 
 
