@@ -1,10 +1,10 @@
-# YAAR’s goal is to merge global banking ecosystem data to benefit society financial grow with an open secure network
+YAAR’s goal is to merge global banking ecosystem data to benefit society financial growth on open secured networks
 
 We will assure here how the main YAAR infrastructure will run based on open secure low-impact blockchain at reduced cost to grant global transaction instantly while integrating customized user ID data settings.
 
 
 
-## Benefit
+Benefit
 YAAR’s Infrastructure main purpose is to benefit single user rights on growing digital scalable and interconnected banking ecosystems. From any device each one of us will explore and interact with third party applications and will be able to share only desired sensible information on each transaction accordingly to personalized settings saved on YAAR Ecosystem. 
 
 Any user digital identity will be linked cryptographically to YAAR individual accounts to spent YAAR Tokens. Information’s stored on blockchain providing a secure open infrastructure accessible to browse and verify each transaction by Merchants and Public Administration officers with a logical privacy protection solution we automatically integrate and update to satisfy local or international regulations.
@@ -19,13 +19,15 @@ YAAR infrastructure main goal is to provide a stable solution to run infinite nu
 
 An interconnected stable and secure Open Banking Ecosystem to allow the entire world populations to purchase and store transaction history on Blockchain.
 
-Making you comfortable to use our financial tools daily is the most important future we want to archive since the beginning. Forget about high interest fees on transaction and start feeling happy on adopting YAAR’s Financial instruments is mandatory to help minorities while keeping the Finance of community strong.
+Forget about high interest transaction fees! We at YAAR focus on making you start feeling happy on adopting new YAAR Financial Instruments to help everyone from most modern city till far remote farmer group. Keeping the finance of all connected communities stronger. Making you comfortable to use our financial tools on a daily basis is the most important future we want to archive since the beginning. 
 
-## No matter where you can always afford our solutions and trust certified blockchain network to fulfil yours financial transaction needs.
+**_No matter where you are located you can always afford our solution and trust the blockchain certified secured network to fulfil your transactions needs._**
 
 
-## # White Paper  > We believe in Open Banking solutions 
+## White Paper  - ### We believe in Open Banking solutions 
 # We move forward
 
-A more transparent but secure infrastructure will grant user security on maintaining sensible data available only when required. Following local regulations to take advantages of bank initiatives to avoid conflicts of any kind.
-We invest any efforts to accomplish highest standards of security to comply with regulations against Money Laundry and any illegal financial transaction. 
+
+
+A more transparent and secure financial infrastructure to grant user security by keeping sensible data available only when required. Following local regulations to take advantages of bank initiatives to avoid conflicts of any kind.
+We invest any efforts to accomplish highest standards of security to comply with regulations against Money Laundry and any illegal financial transaction.
