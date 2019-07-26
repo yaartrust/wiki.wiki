@@ -24,8 +24,39 @@ Keeping the finance of all connected communities stronger. Making you comfortabl
 
 No matter where you are located you can always afford our solution and trust the certified secured blockchain network to fulfil your financial transactions needs.
 
-## White Paper - ### We believe in Open Banking solutions 
+## White Paper - We believe in Open Banking solutions 
 # We move forward
 
-
 A more transparent and secure financial infrastructure to grant user security by keeping private sensible data available only when required. Following local regulations to take advantages of bank initiatives and avoid conflicts of any kind. We invest any efforts to accomplish highest standards of security to comply with regulations against Money Laundry and any illegal financial activity. This help us developing a solid and trustworthy relationship with you and any Government in doubt to spread amazing YAAR technology locally in your country.
+
+
+## Right set of circumstances
+
+We set new standards to deploy a scalable financial infrastructure to perform better and faster than ever.
+Keep reading to discover how blockchain network interaction is an incredible technology at any stage.
+
+•	Private and Business account accessible globally with multiple financial tools to fit your needs
+•	You set your unlimited access to any financial offers and respective privacy settings
+•	Since you are in charge of your account data then is easy to share and trust other verified users
+•	Once Nations adopt our Financial Ecosystem you will engage globally at lowest rates
+•	Easily opt-in and spread the word for a cheap open banking platforms adoption
+
+
+# Now is time for YAAR
+
+You probably noticed almost all banks globally are offering faster money transfer solutions and at this point is normal talking about a real race to get new clients signing up for a digital mobile only bank account.
+We are on this race but at a global scale instead to think only to a single country or few bank branches we want you to be able to open bank account easily with your global digital identity and access your finance everywhere. No more barrier and bureaucracy to limit trades and your experience. Is your life and we need to protect your experience while you travel the world. A unique open and cost-effective banking infrastructure that adapt to each nation thanks to YAAR technology.
+
+You buy, you fly, you book, you eat and everything you deserve to archive in your life is there ready for you.
+We take care of converting your financial asset based on the country regulations where you spend your money at reasonable low rate fees and maintaining the high level of security also on your personal information’s.
+
+# YAAR
+## Required components
+
+1. low-impact eco blockchain network that connect to older banking infrastructures
+2. your YAAR digital ID account linked to YAAR wallet 
+3. Our global scalable regulatory platform to handle financial integration internationally
+4. Privacy management tools available on YAAR ecosystem
+5. YAAR Tokens
+6. You and us 😊 and everyone else 
+
