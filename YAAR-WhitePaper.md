@@ -1,4 +1,4 @@
-# YAAR’s goal is to benefit society by merging banking ecosystem on fast scalable blockchain networks
+# YAAR’s goal is to benefit society by merging banking ecosystem on scalable low-impact blockchain networks
 
 We will assure here how the main YAAR infrastructure will run based on open secure low-impact blockchain at reduced cost to grant global transactions almost instantly while integrating customized user ID data sharing settings.
 
