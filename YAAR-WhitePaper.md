@@ -26,3 +26,6 @@ Making you comfortable to use our financial tools daily is the most important fu
 
 ## # White Paper  > We believe in Open Banking solutions 
 # We move forward
+
+A more transparent but secure infrastructure will grant user security on maintaining sensible data available only when required. Follow local regulations to take advantages of bank initiatives and avoid conflicts of any kind.
+We invest any efforts to accomplish highest standards of security to comply with regulations against Money Laundry and any illegal financial transaction. 
