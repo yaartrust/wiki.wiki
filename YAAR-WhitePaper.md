@@ -9,9 +9,9 @@ YAAR’s Infrastructure main purpose is to benefit single user rights on growing
 
 When is time to integrate and support new technology implementation many banks or local institutions are usually incapable to deliver to communities a better service on time and apparently bureaucracy and politics choices usually affect negatively entire nations development for the benefit of a small group of privileged once.  
 
-At YAAR we believe this is not a democratic approach to new financial technology and we are here to help migrate to a Global Open Banking Ecosystem Standards to benefit governments and each single user on a scalable Financial Infrastructure at unbeatable prices. We push forward and follow new financial laws implementation to support stability and economy grow to our beautiful modern demanding world. We are developing the smarter and faster way to archive goals and connect each community while protecting users sensible information’s and grant highest level of security on each financial transactions.
+At YAAR we believe a better democratic approach to new financial technology and we are here to help migrate to a Global Open Banking Ecosystem Standards to benefit governments and each single user on a scalable Financial Infrastructure at unbeatable prices. We push forward and follow new financial laws implementation to support stability and economy grow to our beautiful modern demanding world. We are developing the smarter and faster way to expand and connect markets and connect each community while protecting users sensible information’s and grant highest level of security on financial transactions.
 
-YAAR infrastructure main goal is to provide a stable solution to an infinite number of transaction in a scalable network that merge and adapt to any country needs to allow local currency exchange to be converted to digital money and follow compliance and Regulations to speedup trading of any kind of services and products available.
+YAAR infrastructure main goal is to provide a stable solution to an infinite number of transactions in a scalable network that merge and adapt to any country needs to allow local currency exchange to be converted to digital money and follow compliance and Regulations to speedup trading of any kind of services and products available.
 
 
 
