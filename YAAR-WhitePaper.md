@@ -11,10 +11,10 @@ Any user digital identity will be linked cryptographically to YAAR individual ac
 
 When is time to integrate and support new payment technology implementation many bank or local institutions usually become incapable to deliver to communities a better service on short time and apparently bureaucracy and confused political choices usually affect negatively entire nations financial grow for the benefit of a small group of privileged once.  
 
-At YAAR we believe in a better democratic approach to new financial technology and we are here to help migrate to a Global Open Banking Ecosystem Standard to benefit Governments and each single citizen to access a scalable Financial Infrastructure at unbeatable prices. We push forward and follow new financial laws implementation to support stability and economy grow to our beautiful modern demanding world.
-We are developing the smarter and fastest way to expand and connect markets and community while protecting clients sensible information’s and grant highest level of security on open financial transactions.
+At YAAR we believe in a better democratic approach to new financial technology and we are here to help migrate to a Global Open Banking Ecosystem Standard to benefit Governments and each single citizen to access a scalable Financial Infrastructure at unbeatable prices. We push forward and follow new financial laws implementation to support stability and economy grow for our beautiful modern demanding world.
+We are developing the smarter and fastest way to expanding and connecting markets to communities while protecting sensible information’s and grant highest level of security on open financial transactions.
 
-YAAR infrastructure main goal is to provide a stable solution to an infinite number of transactions in a scalable network that merge and adapt to any country needs to allow local currency exchange to easily convert to digital money and follow compliance and regulations to speedup trading of any kind of services and products available.
+YAAR infrastructure main goal is to provide a stable solution to run infinite number of transactions in scalable networks to merge and adapt following country needs to allow local currency exchange to easily convert to digital currency and comply with regulations and speedup international trading of services and products.
 
 
 
