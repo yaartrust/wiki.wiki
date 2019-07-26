@@ -35,11 +35,11 @@ A more transparent and secure financial infrastructure to grant user security by
 We set new standards to deploy a scalable financial infrastructure to perform better and faster than ever.
 Keep reading to discover how blockchain network interaction is an incredible technology at any stage.
 
-* •	Private and Business account accessible globally with multiple financial tools to fit your needs
-* •	You set your unlimited access to any financial offers and respective privacy settings
-* •	Since you are in charge of your account data then is easy to share and trust other verified users
-* •	Once Nations adopt our Financial Ecosystem you will engage globally at lowest rates
-* •	Easily opt-in and spread the word for a cheap open banking platforms adoption
+* 	Private and Business account accessible globally with multiple financial tools to fit your needs
+* 	You set your unlimited access to any financial offers and respective privacy settings
+* 	Since you are in charge of your account data then is easy to share and trust other verified users
+* 	Once Nations adopt our Financial Ecosystem you will engage globally at lowest rates
+* 	Easily opt-in and spread the word for a cheap open banking platforms adoption
 
 
 # Now is time for YAAR
