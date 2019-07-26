@@ -7,7 +7,7 @@ We will assure here how the main YAAR infrastructure will run based on open secu
 ## Benefit
 YAAR’s Infrastructure main purpose is to benefit single user rights on growing digital scalable and interconnected banking ecosystems. From any device each one of us will explore and interact with third party applications and will be able to share only desired sensible information on each transaction accordingly to personalized settings saved on YAAR Ecosystem. 
 
-Any user digital identity will be linked cryptographically to YAAR individual accounts to spent YAAR Tokens. Information’s stored on blockchain will provide a secure open infrastructure accessible to browse and verify each transaction by Merchants and Public Administration officers with a logical privacy protection solution we automatically integrate and update to satisfy local or international regulations.
+Any user digital identity will be linked cryptographically to YAAR individual accounts to spent YAAR Tokens. Information’s stored on blockchain providing a secure open infrastructure accessible to browse and verify each transaction by Merchants and Public Administration officers with a logical privacy protection solution we automatically integrate and update to satisfy local or international regulations.
 
 When is time to integrate and support new payment technology implementation many bank or local institutions usually become incapable to deliver to communities a better service on short time and apparently bureaucracy and confused political choices usually affect negatively entire nations financial grow for the benefit of a small group of privileged once.  
 
