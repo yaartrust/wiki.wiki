@@ -60,3 +60,24 @@ We take care of converting your financial asset based on the country regulations
 5. YAAR Tokens
 6. You and us 😊 and everyone else 
 
+The common integration of blockchain networks are actually limited to a “not so open” way to operate and or transmit information across different infrastructures and in many cases conflicts arise due of multiple issues like the losses of important information attached to a payment that unfortunately for a different coding structure may not accept part of the data. We focus in the inter-operability capabilities of each network to make blockchain infrastructures actually safely connect to each other and share authorized information for billions of transactions. 
+
+## We must avoid monopoly!
+  
+Adding a bit more data inside each transaction will provide extra service the citizen are now looking for and should follow some regulations to guarantee a safety standards and match privacy policy globally. Business or private clients using YAAR Tokens on YAAR Blockchain will receive a better experience thanks to a proprietary AI solution capable to handle requirements based on user settings and adapt to each country specific rules for financial transactions.
+
+An example: An Italian citizen want to purchase a Tea gift box from an e-commerce store in Sri Lanka, so Italian regulation require the buyer to include just name and address and can use a credit card of someone else to pay for the gift box.  But what happen if the seller country rules will not accept the order because his country require also a passport number or a phone number or email address attached to the order itself? 
+How you “the buyer” can actually know all countries trading rules and requirements? Well is quiet complicated and here why we at YAAR will invest in research and development of our blockchain with international trading regulations in mind. We must assure you both countries protect your privacy and funds adapting to a network that exchange data following specific criteria.
+
+Adapting our blockchain to existing ones and or integrate our solutions into old banking infrastructure we archive our goal to make each transaction almost instantly available and verified. Users will engage with our app on websites or in stores to perform secure payments with our cryptocurrency YAAR.
+
+# Why the name YAAR?
+
+Commonly used in India YAAR mean friend! YAAR mean buddy and so YAAR Tokens will become a friendly secure way to exchange funds when buying products and services worldwide while keeping track of information’s actually broadcasted on the blockchain.
+
+Want to know more in detail about YAAR Blockchain please visit______ technical paper.
+
+Then with YAAR’s mobile application and web-interface we will grant you easy and fast transactions from your old banking system to new cryptographically open banking infrastructures. Converting currencies will become even cheaper and instantly accessible everywhere you are. No extra fees, No waiting, No line!
+
+
+To make YAAR stable and avoid volatility we have created a specific algorithm that constantly monitor multiple countries financial activity and will trigger on a long time period only. Also, we allow our users to opt for an automatic pricing variation when some specific market conditions are reached. This automatic pricing future is available for merchant adopting our payment infrastructure easily integrable on selling channel like e-commerce.  
