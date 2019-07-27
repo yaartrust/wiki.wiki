@@ -75,9 +75,27 @@ Syncing our blockchain to existing ones and or integrate our solutions into obso
 
 Commonly used in India YAAR mean friend! YAAR mean buddy and so YAAR Tokens will become a friendly secure way to exchange funds when buying products and services worldwide while keeping track of sensible information’s broadcasted on the blockchain.
 
-Want to know more in detail about YAAR Blockchain please visit______ technical paper (coming soon).
+Want to know more in detail about YAAR Blockchain please visit YAAR technical paper (coming soon).
 
 Then with YAAR’s mobile application and web-interface we will grant you easy and fast transactions from your old banking system to new cryptographically open banking infrastructures. Converting currencies will become even cheaper and instantly accessible everywhere you are. No extra fees, No waiting, No line!
 
 
 To make YAAR stable and avoid volatility we have created a specific algorithm that constantly monitor multiple countries financial activity and will trigger on a long time period only. Also, we allow our users to opt for an automatic pricing variation when some specific market conditions are reached. This automatic pricing future is available to merchant adopting our payment infrastructure easily integrable on existing e-commerce selling channel.
+
+# Administrators
+We are now forming a team of attorneys specialized in Compliance & Regulations practise over different countries to support frictionless integration of YAAR Blockchain Open Banking Infrastructure in synchronization to active and upcoming laws. We want governments to reach as and collaborate with our teams to mitigate issues in switching period and assure to comply and protect each transferable assets and information.
+Highly qualified group of attorneys will power the privacy and sharing data capability of YAAR core privacy and sharing data exchange capability. Both Institutions and end users must feel confident and trust YAAR blockchain.
+
+If the value of YAAR Tokens will reduce almost to zero the volatility to protect your assets, then on the background a strong team of developers must implement our technology with meticulous process in synergy with our attorney teams to allow anyone obtain real benefit while using our financial tools.
+
+The company core gross incomes will be managed to sustain continuous integration in new countries and provide stability in this new market and multiply the nodes connected to our blockchain. In each country we will respect local regulation and push for merging with other countries rules to obtain international transaction homogeneity.
+
+## YAAR will mirror social community needs from each country and our team of attorneys and developers will become the reference for Governors looking to adapt to YAAR Open Banking Ecosystem.
+
+Our technical partners are established companies with already proved records of hardware infrastructure security that grant and accomplish with our high security requirements. We will display shortly our Hardware and Software Business Partners for each country on the country development list (soon available).
+
+We inform our qualified clients and partners interested to contribute and adopt YAAR technology in the near future that the main YAAR blockchain development will be maintained by multiple entities globally each one facing different taxation and subject by local certifications and regulations. In the case we “YAAR company” will opt to start a fundraising campaign we will inform public or private investors of such ICO scheme and we will publish accordingly all required company information. In reference of banking activity, we will confirm the relative financial licence number following local regulations. Landing and Credit Cards are also subject to local regulations and vary by country. 
+
+Father
+
+
