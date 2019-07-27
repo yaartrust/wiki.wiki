@@ -75,7 +75,7 @@ Adapting our blockchain to existing ones and or integrate our solutions into old
 
 Commonly used in India YAAR mean friend! YAAR mean buddy and so YAAR Tokens will become a friendly secure way to exchange funds when buying products and services worldwide while keeping track of information’s actually broadcasted on the blockchain.
 
-Want to know more in detail about YAAR Blockchain please visit______ technical paper.
+Want to know more in detail about YAAR Blockchain please visit______ technical paper (sson available).
 
 Then with YAAR’s mobile application and web-interface we will grant you easy and fast transactions from your old banking system to new cryptographically open banking infrastructures. Converting currencies will become even cheaper and instantly accessible everywhere you are. No extra fees, No waiting, No line!
 
