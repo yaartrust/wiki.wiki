@@ -69,11 +69,11 @@ Adding a bit more data inside each transaction will provide an extra service tha
 An example: An Italian citizen want to purchase a Tea gift box from an e-commerce store in Sri Lanka, so Italian regulation require the buyer to just include name and address and allow to use a credit card of a parent to purchase for the gift box.  But what happen if the seller country rules will not accept the order because his own country require also the buyer passport number or buyer phone number and email address attached to the order itself? 
 How you “the buyer” can actually know each country trading rules and requirements to fulfil an order correctly? Well is very complicated to track Compliance & Regulations globally but at YAAR we prefer to invest in research and track updates to grant YAAR blockchain follow international trading laws. We must assure both countries protect your privacy and transaction are adapting to a network that exchange data following specific principle.
 
-Adapting our blockchain to existing ones and or integrate our solutions into old banking infrastructure we archive our goal to make each transaction almost instantly available and verified. Users will engage with our app on websites or in stores to perform secure payments with our cryptocurrency YAAR.
+Syncing our blockchain to existing ones and or integrate our solutions into obsolete banking infrastructure allow us to archive our goals to make each transaction almost instantly and able to carry all verified data. Users will engage with our application and websites or at local stores to perform secure payments with our cryptocurrency.
 
 # Why the name YAAR?
 
-YAAR mean friend! YAAR mean buddy and so YAAR Tokens will become a friendly secure way to exchange funds when buying products and services worldwide while keeping track of information’s actually broadcasted on the blockchain.
+Commonly used in India YAAR mean friend! YAAR mean buddy and so YAAR Tokens will become a friendly secure way to exchange funds when buying products and services worldwide while keeping track of sensible information’s broadcasted on the blockchain.
 
 Want to know more in detail about YAAR Blockchain please visit______ technical paper (coming soon).
 
