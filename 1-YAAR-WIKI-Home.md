@@ -21,3 +21,4 @@ We inform our followers that our officials pages are listed below:
 * https://yaar.io Main sourcecode website
 * https://yaartrust.com Organization running the development
 * https://yaarbank.com Future WebPage of YAAR's Banking Solutions
+YAAR Telegram is reachable @ [YAAR TELEGRAM](https://t.me/yaartrust)
