@@ -97,5 +97,5 @@ Our technical partners are established companies with already proved records of 
 We inform our qualified clients and partners interested to contribute and adopt YAAR technology in the near future that the main YAAR blockchain development will be maintained by multiple entities globally each one facing different taxation and subject by local certifications and regulations. In the case we “YAAR company” will opt to start a fundraising campaign we will inform public or private investors of such ICO scheme and we will publish accordingly all required company information. In reference of banking activity, we will confirm the relative financial licence number following local regulations. Landing and Credit Cards are also subject to local regulations and vary by country. 
 
 Father
-
+To know more about YAAR founder and the philosophy behind the YAAR Blockchain please stay tuned while we update our white paper and websites.
 
