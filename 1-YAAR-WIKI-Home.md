@@ -1,5 +1,7 @@
 ## Welcome
 
+**PLEASE NOTE: BE AWARE OF SCAM EMAILS AND TRUST ONLY EMAIL COMING FROM OUR OFFICIAL WEBSITES. PLEASE UPDATE OF SUSPICIOUS INCOMING EMAILS THAT IMPERSONATE OUR BRANDS OR WEBSITES**
+
 Here you can browse YAAR uptades over YAAR's Technologies development and YAAR Blockchain network status.
 The wiki guide you to discover the Open Bancking Ecosystem we are developing to distribute YAAR Open Financial Instruments across multiple regions and devices.
 
