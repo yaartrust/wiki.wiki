@@ -36,27 +36,27 @@ Right set of circumstances
 
 We now set new standards to deploy scalable financial infrastructure to perform better and faster than ever. Keep reading to discover how our blockchain network interaction is a forward technology on any stage.
 
-    Private and Business account accessible globally with multiple financial tools to fit your needs
-    You set access to any Live Financial promotion and relative privacy settings
-    Since you are in charge of your account data is easier to share and trust other verified users
-    Once nations adopt our Open Banking system you will enjoy globally lowest rates
-    Easily opt-in and spread the word to a cheap open banking platforms adoption
+*     Private and Business account accessible globally with multiple financial tools to fit your needs
+*     You set access to any Live Financial promotion and relative privacy settings
+*     Since you are in charge of your account data is easier to share and trust other verified users
+*     Once nations adopt our Open Banking system you will enjoy globally lowest rates
+*     Easily opt-in and spread the word to a cheap open banking platforms adoption
 
 Now is time for YAAR
 
 You probably noticed almost all banks globally are offering faster money transfer solutions and at this time we can literally talk about a race to attract new clients into new digital only bank solutions. We are on this race too but we are focusing at a global scale. instead to think only to a single country or few bank branches on each nation we want you to be able to open bank account easily with your global digital identity and access your finance everywhere at unbeatable fees. No more barrier and bureaucracy to limit your experience when is time to buy and receive money in any currency. Is your life and your money and we need to protect it globally. A unique open and cost-effective banking infrastructure that adapt to each nation thanks to YAAR technology.
 
 You buy, you fly, you book, you eat and everything you deserve to archive in your life is there ready for you. We take care of converting your financial asset based on the country regulations where you spend your money at reasonable low conversion rates and maintaining the highest level of security connected to your personal data.
-YAAR
-Required components
 
-    low-impact eco blockchain network that connect to obsolete banking infrastructures
-    your YAAR digital ID account linked to YAAR wallet
-    Our global scalable regulatory platform to handle financial integration internationally
-    Privacy management settings tools available to each YAAR account
-    YAAR Tokens
-    YAAR AI solution on transaction
-    You and us and everyone else 😊
+YAAR Required components:
+
+*     low-impact eco blockchain network that connect to obsolete banking infrastructures
+*     your YAAR digital ID account linked to YAAR wallet
+*     Our global scalable regulatory platform to handle financial integration internationally
+*     Privacy management settings tools available to each YAAR account
+*     YAAR Tokens
+*     YAAR AI solution on transaction
+*     You and us and everyone else 😊
 
 The common integration of blockchain networks are actually limited to a “not so open” way to operate and or transmit information across different infrastructures and in many cases many conflicts arise due of multiple technical issues arise. The losses of important information attached to a payment that commonly may not communicate correctly to the receiving counterpart all the data. We focus in the inter-operability capabilities of each network to make blockchain infrastructures actually safely connect and then share authorized information only on billions of transactions. If any banking ecosystem look obsolete then we will invest in upgrading to our new Open Banking standards to provide better services to scale.
 We must avoid monopoly!
