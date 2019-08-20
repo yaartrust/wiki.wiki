@@ -36,11 +36,11 @@ Right set of circumstances
 
 We now set new standards to deploy scalable financial infrastructure to perform better and faster than ever. Keep reading to discover how our blockchain network interaction is a forward technology on any stage.
 
-*     Private and Business account accessible globally with multiple financial tools to fit your needs
-*     You set access to any Live Financial promotion and relative privacy settings
-*     Since you are in charge of your account data is easier to share and trust other verified users
-*     Once nations adopt our Open Banking system you will enjoy globally lowest rates
-*     Easily opt-in and spread the word to a cheap open banking platforms adoption
+Private and Business account accessible globally with multiple financial tools to fit your needs
+You set access to any Live Financial promotion and relative privacy settings
+Since you are in charge of your account data is easier to share and trust other verified users
+Once nations adopt our Open Banking system you will enjoy globally lowest rates
+Easily opt-in and spread the word to a cheap open banking platforms adoption
 
 Now is time for YAAR
 
@@ -50,13 +50,13 @@ You buy, you fly, you book, you eat and everything you deserve to archive in you
 
 YAAR Required components:
 
-*     low-impact eco blockchain network that connect to obsolete banking infrastructures
-*     your YAAR digital ID account linked to YAAR wallet
-*     Our global scalable regulatory platform to handle financial integration internationally
-*     Privacy management settings tools available to each YAAR account
-*     YAAR Tokens
-*     YAAR AI solution on transaction
-*     You and us and everyone else 😊
+low-impact eco blockchain network that connect to obsolete banking infrastructures
+your YAAR digital ID account linked to YAAR wallet
+Our global scalable regulatory platform to handle financial integration internationally
+Privacy management settings tools available to each YAAR account
+YAAR Tokens
+YAAR AI solution on transaction
+You and us and everyone else 😊
 
 The common integration of blockchain networks are actually limited to a “not so open” way to operate and or transmit information across different infrastructures and in many cases many conflicts arise due of multiple technical issues arise. The losses of important information attached to a payment that commonly may not communicate correctly to the receiving counterpart all the data. We focus in the inter-operability capabilities of each network to make blockchain infrastructures actually safely connect and then share authorized information only on billions of transactions. If any banking ecosystem look obsolete then we will invest in upgrading to our new Open Banking standards to provide better services to scale.
 We must avoid monopoly!
