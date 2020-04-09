@@ -60,14 +60,14 @@ You buy, you fly, you book, you eat and everything you deserve to archive in you
     Privacy management setting tools available to each YAAR account
     YAAR Tokens
     YAAR AI solution
-    A more open to changes finance world
+    A more open to changes financial world
     You… and us, and everyone else 😊
 
 The common integration of blockchain networks are actually limited to a “not so open” way to operate and or transmit information across different infrastructures and in many cases, conflicts arise due of multiple technical issues. The losses of important information attached to a payment that commonly may not communicate all the data correctly to the receiving counterpart. We focus in the inter-operability capabilities of each network to make blockchain infrastructures actually safe-connected and then be sure to share only authorized information on billions of transactions.
 
 ### If any bank eco-system look obsolete then we will invest in upgrading to our new Open Banking standards to provide a better services to scale on demand.
 
-## We must avoid monopoly
+## We must avoid market monopoly
 
 Adding a layer of security inside each transaction will provide an extra service that today citizens are now deserve to guarantee financial safety standards to match privacy policy globally. Business or private clients using YAAR Tokens on YAAR compatible Blockchains will receive a better experience thanks to a proprietary AI solution capable to handle requirements based on user settings and adapt to each country local rules for financial transactions.
 
