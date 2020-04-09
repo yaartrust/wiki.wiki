@@ -1,13 +1,13 @@
 ## Welcome
 
-**PLEASE NOTE: BE AWARE OF SCAM EMAILS AND TRUST ONLY EMAIL COMING FROM OUR OFFICIAL WEBSITES. PLEASE UPDATE OF SUSPICIOUS INCOMING EMAILS THAT IMPERSONATE OUR BRANDS OR WEBSITES**
+**PLEASE NOTE: BE AWARE OF SCAM EMAILS AND TRUST ONLY EMAIL COMING FROM OUR OFFICIAL WEBSITES. PLEASE UPDATE YAAR TEAM OF SUSPICIOUS INCOMING EMAILS THAT IMPERSONATE OUR BRANDS OR WEBSITES**
 
-Here you can browse YAAR uptades over YAAR's Technologies development and YAAR Blockchain network status.
-The wiki guide you to discover the Open Bancking Ecosystem we are developing to distribute YAAR Open Financial Instruments across multiple regions and devices.
+Here you can browse YAAR's uptades over Technology development and YAAR Financial Network Blockchain.
+The wiki guide you to discover the Open Bancking Ecosystem we develop to distribute YAAR Tokens and Open Financial Instruments across multiple regions and devices.
 
 Please check the "Projects" TAB above to discover Projects updates and improvements.
 
-On **BASIC** page you can read about the fundamentals of YAAR Financial Technology and integrations we will support.
+On **BASIC** page you can read about the fundamentals of YAAR Financial Technology and integrations roadmap.
 
 The main coding updates of YAAR TRUST Technology will be visible at GitHub YAAR TRUST corporate account at the link below:
 
@@ -20,8 +20,8 @@ Read our White Paper @ https://github.com/yaartrust/wiki/wiki/YAAR-WhitePaper
 
 We inform our followers that our officials pages are listed below:
 
-* https://yaar.io Main sourcecode website
-* https://yaartrust.com Organization running the development
+* https://yaar.io Main BlockChain website
+* https://yaartrust.com Organization running the YAAR development
 * https://yaarbank.com Future WebPage of YAAR's Banking Solutions
 
 YAAR Telegram is reachable @ [YAAR TELEGRAM](https://t.me/yaartrust)
